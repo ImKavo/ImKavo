@@ -5,10 +5,6 @@
 </div>
 
 
-About me:
-- I'm DevOps Engineer from 🇺🇦Ukraine 
-- 🤝🏻 I’m looking to collaborate w/ interesting people and challenging tasks
-- 📫 maksym.ivanov057@gmail.com
 
 <!---
 ImKavo/ImKavo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
